@@ -49,7 +49,7 @@ services:
     networks:
       - pf-net
     environment:
-      - NGINX_PROXY=http://${PROJECT_NAME}-backend:3000
+      - NGINX_PROXY=http://${PROJECT_NAME}-backend:3769
       - NGINX_PORT=${FRONTEND_PORT}
 volumes:
   pf-data:
